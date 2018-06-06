@@ -29,5 +29,5 @@ Equipe 03
 
 Casos de Uso equipe 03
 
-- Manter Carrinho de Pedidos
-- Realizar Pedido
+- Manter Categorias
+- Manter Instituição
