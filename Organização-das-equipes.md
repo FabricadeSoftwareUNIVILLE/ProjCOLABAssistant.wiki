@@ -1,0 +1,20 @@
+Equipe 01
+- Danyel dos Reis
+- Ederson Ravizza
+- Erick Ricardo Budal
+- Paulo Stocker
+- Lucas Ryuichi Martinez Nakagawa
+
+Casos de Uso equipe 01
+- Reportar Evolução da Produção
+- Enviar Mensagens de Alerta
+- Acompanhar Pedidos
+
+Equipe 02
+- Danieli - DanieliGarcia
+- Steffany - steffany-cruz
+- Tháfila - thafilakrumf
+
+Casos de Uso equipe 02
+- Manter Usuário
+- Reportar Evolução da Produção
