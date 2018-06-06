@@ -18,3 +18,16 @@ Equipe 02
 Casos de Uso equipe 02
 - Manter Usuário
 - Reportar Evolução da Produção
+
+Equipe 03
+
+- Marcus
+- Karlos
+- Anne
+- Sabrina
+- Raysa
+
+Casos de Uso equipe 03
+
+- Manter Carrinho de Pedidos
+- Realizar Pedido
