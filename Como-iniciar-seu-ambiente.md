@@ -10,3 +10,11 @@
 git add .
 git commit -m "descrição das suas alterações"
 git push -u origin NOMEDASUABRANCH
+
+**Criação do banco de dados**
+
+create database colabassistant;
+
+grant all privileges on colabassistant.* to 'bob'@'localhost' identified by 'bob';
+
+flush privileges;
