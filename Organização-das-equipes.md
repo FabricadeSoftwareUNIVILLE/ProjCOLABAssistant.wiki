@@ -1,33 +1,50 @@
-Equipe 01
+# Equipe 01
 - Danyel dos Reis
 - Ederson Ravizza
 - Erick Ricardo Budal
 - Paulo Stocker
 - Lucas Ryuichi Martinez Nakagawa
 
-Casos de Uso equipe 01
+###Casos de Uso equipe 01
 - Reportar Evolução da Produção
 - Enviar Mensagens de Alerta
 - Acompanhar Pedidos
 
-Equipe 02
+# Equipe 02
 - Danieli - DanieliGarcia
 - Steffany - steffany-cruz
 - Tháfila - thafilakrumf
 
-Casos de Uso equipe 02
+###Casos de Uso equipe 02
 - Manter Usuário
 - Reportar Evolução da Produção
 
-Equipe 03
-
+# Equipe 03
 - Marcus
 - Karlos
 - Anne
 - Sabrina
 - Raysa
 
-Casos de Uso equipe 03
-
+###Casos de Uso equipe 03
 - Manter Categorias
 - Manter Instituição
+
+# Equipe 04
+- Luiz Eduardo
+- Bruno Cristofolini
+- Nelson Basilio
+- Gabriel Klauberg
+- Maicon Cerutti
+
+###Casos de Uso equipe 04
+- Registro de novos terapeutas ocupacionais
+- Realizar pedido
+- Acompanhar pedido
+
+# Equipe 05
+- Geórgia 
+- Luca
+
+###Casos de Uso equipe 05
+- Consultar Catálogo de Assessórios
