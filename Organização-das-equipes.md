@@ -5,7 +5,7 @@
 - Paulo Stocker
 - Lucas Ryuichi Martinez Nakagawa
 
-###Casos de Uso equipe 01
+### Casos de Uso equipe 01
 - Reportar Evolução da Produção
 - Enviar Mensagens de Alerta
 - Acompanhar Pedidos
@@ -15,7 +15,7 @@
 - Steffany - steffany-cruz
 - Tháfila - thafilakrumf
 
-###Casos de Uso equipe 02
+### Casos de Uso equipe 02
 - Manter Usuário
 - Reportar Evolução da Produção
 
@@ -26,7 +26,7 @@
 - Sabrina
 - Raysa
 
-###Casos de Uso equipe 03
+### Casos de Uso equipe 03
 - Manter Categorias
 - Manter Instituição
 
@@ -37,7 +37,7 @@
 - Gabriel Klauberg
 - Maicon Cerutti
 
-###Casos de Uso equipe 04
+### Casos de Uso equipe 04
 - Registro de novos terapeutas ocupacionais
 - Realizar pedido
 - Acompanhar pedido
@@ -46,5 +46,5 @@
 - Geórgia 
 - Luca
 
-###Casos de Uso equipe 05
+### Casos de Uso equipe 05
 - Consultar Catálogo de Assessórios
