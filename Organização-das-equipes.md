@@ -20,8 +20,8 @@
 
 ### Casos de Uso equipe 01
 - Gerar relatórios de Usuários
-- Enviar Mensagens de Alerta
-- Acompanhar Pedidos
+- Gerar relatório de Instituições 
+- Gerar relatório de Acessórios por Categoria
 
 # Equipe 02
 - Danieli - DanieliGarcia
