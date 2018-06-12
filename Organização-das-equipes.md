@@ -19,7 +19,7 @@
 - Lucas Ryuichi Martinez Nakagawa
 
 ### Casos de Uso equipe 01
-- Reportar Evolução da Produção
+- Gerar relatórios de Usuários
 - Enviar Mensagens de Alerta
 - Acompanhar Pedidos
 
