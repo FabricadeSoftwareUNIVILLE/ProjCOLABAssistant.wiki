@@ -20,7 +20,7 @@
 ### Casos de Uso equipe 01
 - Gerar relatórios de Usuários
 - Gerar relatório de Instituições 
-- Gerar relatório de Acessórios por Categoria
+- Gerar relatório de Pedidos por Status
 
 # Equipe 02
 - Danieli - DanieliGarcia
