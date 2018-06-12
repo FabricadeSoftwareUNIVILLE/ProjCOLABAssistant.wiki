@@ -62,7 +62,7 @@
 ### Casos de Uso equipe 05
 - Consultar Catálogo de Assessórios
 
-#Equipe 06
+# Equipe 06
 - Guilherme Siewert
 
 ### Casos de Uso equipe 06
