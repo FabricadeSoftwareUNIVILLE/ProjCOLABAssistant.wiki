@@ -61,3 +61,9 @@
 
 ### Casos de Uso equipe 05
 - Consultar Catálogo de Assessórios
+
+#Equipe 06
+
+### Casos de Uso equipe 06
+
+- Gerar relatório de Pedidos por usuário solicitante
