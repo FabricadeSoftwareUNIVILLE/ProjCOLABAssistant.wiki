@@ -1,7 +1,6 @@
 # SEM EQUIPE
 - EDUARDO PHILLIPE DE BORBA LEE
 - ELI FLORENCIO PEREIRA
-- FELIPE AUGUSTO BORGES
 - GUILHERME SIEWERT
 - JOÃO MARCOS ELIAS MATIAS
 - LEONARDO SCHMÜCKER
@@ -68,3 +67,10 @@
 ### Casos de Uso equipe 06
 
 - Gerar relatório de Pedidos por usuário solicitante
+
+# Equipe 07
+- Felipe Augusto Borges
+
+### Casos de Uso equipe 07
+
+- Gerar relatório número de peças produzidas por tipo de acessório
