@@ -63,6 +63,7 @@
 - Consultar Catálogo de Assessórios
 
 #Equipe 06
+- Guilherme Siewert
 
 ### Casos de Uso equipe 06
 
