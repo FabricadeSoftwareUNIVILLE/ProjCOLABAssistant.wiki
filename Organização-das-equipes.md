@@ -79,7 +79,12 @@
 - Manter Cidade
 - Manter Acessórios Assistivos
 
+# Equipe 09
+- Marcos Alexandre
+- João Marcos
+- Marcelo Alves
 
-
+### Casos de Uso equipe 09
+- Gerar relatório de Acessórios por Categoria
 
 
