@@ -1,9 +1,7 @@
 # SEM EQUIPE
 - EDUARDO PHILLIPE DE BORBA LEE
-- ELI FLORENCIO PEREIRA
 - GUILHERME SIEWERT
 - JOÃO MARCOS ELIAS MATIAS
-- LEONARDO SCHMÜCKER
 - LUAN FERNANDO DE SOUZA FERREIRA
 - LUAN MARCELO LACOWICZ
 - MARCELO ALVES JUNIOR
@@ -58,18 +56,22 @@
 - Geórgia 
 - Luca
 
-### Casos de Uso equipe 05
-- Consultar Catálogo de Assessórios
-
 # Equipe 06
 - Guilherme Siewert
+
+# Equipe 07
+- Felipe Augusto Borges
+
+# Equipe 08
+- Leonardo Schmucker
+- Eli Florencio Pereira
+
+### Casos de Uso equipe 05
+- Consultar Catálogo de Assessórios
 
 ### Casos de Uso equipe 06
 
 - Gerar relatório de Pedidos por usuário solicitante
-
-# Equipe 07
-- Felipe Augusto Borges
 
 ### Casos de Uso equipe 07
 
