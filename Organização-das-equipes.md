@@ -71,7 +71,9 @@
 # Equipe 08
 - Leonardo Schmucker
 - Eli Florencio Pereira
-
+### Casos de Uso equipe 08
+- Manter Cidade
+- Manter Acessórios Assistivos
 
 
 
