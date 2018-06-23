@@ -16,6 +16,7 @@
 - Gerar relatórios de Usuários
 - Gerar relatório de Instituições 
 - Gerar relatório de Pedidos por Status
+- Gerar relatório de Pedidos por usuário solicitante
 
 # Equipe 02
 - Danieli - DanieliGarcia
@@ -60,7 +61,7 @@
 - Guilherme Siewert
 
 ### Casos de Uso equipe 06
-- Gerar relatório de Pedidos por usuário solicitante
+- (Gerar relatório de Pedidos por usuário solicitante) (falar com o Erick)
 
 # Equipe 07
 - Felipe Augusto Borges
