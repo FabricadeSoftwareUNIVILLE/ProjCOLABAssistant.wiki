@@ -1,8 +1,5 @@
 # SEM EQUIPE
-- EDUARDO PHILLIPE DE BORBA LEE
-- LUAN FERNANDO DE SOUZA FERREIRA
-- LUAN MARCELO LACOWICZ
-
+- TODOS TEM EQUIPE, AGORA :)
 
 # Equipe 01
 - Danyel dos Reis
@@ -84,4 +81,12 @@
 ### Casos de Uso equipe 09
 - Gerar relatório de Acessórios por Categoria
 
+# Equipe 10
+- EDUARDO PHILLIPE DE BORBA LEE
+- LUAN FERNANDO DE SOUZA FERREIRA
+- LUAN MARCELO LACOWICZ
+
+### Casos de Uso equipe 10
+- Manter Carrinho de Pedidos
+- Enviar mensagens de alerta
 
