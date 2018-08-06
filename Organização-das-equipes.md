@@ -33,6 +33,7 @@
 ### Casos de Uso equipe 03
 - Manter Categorias
 - Manter Instituição
+- Manter Cores Padrões dos Acessórios
 
 # Equipe 04
 - Luiz Eduardo
