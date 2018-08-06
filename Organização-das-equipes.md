@@ -34,6 +34,7 @@
 - Manter Categorias
 - Manter Instituição
 - Manter Cores Padrões dos Acessórios
+- Manter Tamanho Padrões dos Acessórios
 
 # Equipe 04
 - Luiz Eduardo
