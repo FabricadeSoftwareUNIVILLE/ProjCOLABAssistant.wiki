@@ -53,7 +53,7 @@
 - Luca
 
 ### Casos de Uso equipe 05
-- Consultar Catálogo de Assessórios
+- Consultar Catálogo de Assessórios(Continuação)
 
 # Equipe 06
 - Guilherme Siewert
