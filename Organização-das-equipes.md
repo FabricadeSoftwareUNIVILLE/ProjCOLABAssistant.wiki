@@ -7,11 +7,12 @@
 - Guilherme Siewert
 
 ### Casos de Uso equipe 01
+- Manter Acessórios Assistivos
+- Gerar relatório de Pedidos por usuário solicitante
+
 <s>Gerar relatórios de Usuários</s>
 <s>Gerar relatório de Instituições</s> 
 <s>Gerar relatório de Pedidos por Status</s>
-Manter Acessórios Assistivos
-Gerar relatório de Pedidos por usuário solicitante
 
 # Equipe 02
 - Danieli - DanieliGarcia
@@ -19,8 +20,9 @@ Gerar relatório de Pedidos por usuário solicitante
 - Tháfila - thafilakrumf
 
 ### Casos de Uso equipe 02
+- Reportar Evolução da Produção
+
 <s>Manter Usuário</s>
-Reportar Evolução da Produção
 
 # Equipe 03
 - Marcus
@@ -31,8 +33,9 @@ Reportar Evolução da Produção
 
 ### Casos de Uso equipe 03
 Manter Categorias
-<s>Manter Instituição<s>
 Manter Cores Padrões dos Acessórios
+
+<s>Manter Instituição<s>
 
 # Equipe 04
 - Luiz Eduardo
@@ -42,9 +45,10 @@ Manter Cores Padrões dos Acessórios
 - Maicon Cerutti
 
 ### Casos de Uso equipe 04
-<s>Registro de novos terapeutas ocupacionais</s>
 Realizar pedido
 Acompanhar pedido
+
+<s>Registro de novos terapeutas ocupacionais</s>
 
 # Equipe 05
 - Geórgia 
@@ -75,9 +79,10 @@ Auxiliar a equipe 05
 - Marcelo Alves
 
 ### Casos de Uso equipe 09
-<s>Gerar relatório de Acessórios por Categoria</s>
 Manter Tamanho Padrões dos Acessórios
 Auxiliar a equipe 04
+
+<s>Gerar relatório de Acessórios por Categoria</s>
 
 # Equipe 10
 - EDUARDO PHILLIPE DE BORBA LEE
