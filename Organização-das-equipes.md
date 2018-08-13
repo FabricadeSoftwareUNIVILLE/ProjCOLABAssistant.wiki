@@ -1,18 +1,17 @@
-# SEM EQUIPE
-- TODOS TEM EQUIPE, AGORA :)
-
 # Equipe 01
 - Danyel dos Reis
 - Ederson Ravizza
 - Erick Ricardo Budal
 - Paulo Stocker
 - Lucas Ryuichi Martinez Nakagawa
+- Guilherme Siewert
 
 ### Casos de Uso equipe 01
-- Gerar relatórios de Usuários
-- Gerar relatório de Instituições 
-- Gerar relatório de Pedidos por Status
-- (Gerar relatório de Pedidos por usuário solicitante)
+<s>Gerar relatórios de Usuários</s>
+<s>Gerar relatório de Instituições</s> 
+<s>Gerar relatório de Pedidos por Status</s>
+- Manter Acessórios Assistivos
+- Gerar relatório de Pedidos por usuário solicitante
 
 # Equipe 02
 - Danieli - DanieliGarcia
@@ -20,7 +19,7 @@
 - Tháfila - thafilakrumf
 
 ### Casos de Uso equipe 02
-- Manter Usuário
+<s>Manter Usuário</s>
 - Reportar Evolução da Produção
 
 # Equipe 03
@@ -32,9 +31,8 @@
 
 ### Casos de Uso equipe 03
 - Manter Categorias
-- Manter Instituição
+<s>Manter Instituição<s>
 - Manter Cores Padrões dos Acessórios
-- Manter Tamanho Padrões dos Acessórios
 
 # Equipe 04
 - Luiz Eduardo
@@ -44,7 +42,7 @@
 - Maicon Cerutti
 
 ### Casos de Uso equipe 04
-- Registro de novos terapeutas ocupacionais
+<s>Registro de novos terapeutas ocupacionais</s>
 - Realizar pedido
 - Acompanhar pedido
 
@@ -54,18 +52,14 @@
 
 ### Casos de Uso equipe 05
 - Consultar Catálogo de Assessórios(Continuação)
-
-# Equipe 06
-- Guilherme Siewert
-
-### Casos de Uso equipe 06
-- (Gerar relatório de Pedidos por usuário solicitante) (Equipe 01, relacionado)
+- Manter Carrinho de Pedidos
 
 # Equipe 07
 - Felipe Augusto Borges
 
 ### Casos de Uso equipe 07
 - Gerar relatório número de peças produzidas por tipo de acessório
+- Gerar relatório de pedidos em atraso
 
 # Equipe 08
 - Leonardo Schmucker
@@ -73,7 +67,7 @@
 
 ### Casos de Uso equipe 08
 - Manter Cidade
-- Manter Acessórios Assistivos
+- Auxiliar a equipe 05
 
 # Equipe 09
 - Marcos Alexandre
@@ -81,7 +75,9 @@
 - Marcelo Alves
 
 ### Casos de Uso equipe 09
-- Gerar relatório de Acessórios por Categoria
+<s>Gerar relatório de Acessórios por Categoria</s>
+- Manter Tamanho Padrões dos Acessórios
+- Auxiliar a equipe 04
 
 # Equipe 10
 - EDUARDO PHILLIPE DE BORBA LEE
@@ -89,6 +85,6 @@
 - LUAN MARCELO LACOWICZ
 
 ### Casos de Uso equipe 10
-- Manter Carrinho de Pedidos
 - Enviar mensagens de alerta
+- Modelo de arquitetura para upload de arquivos
 
