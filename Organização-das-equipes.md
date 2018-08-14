@@ -44,6 +44,7 @@ Manter Cores Padrões dos Acessórios
 - Nelson Basilio
 - Gabriel Klauberg
 - Maicon Cerutti
+- Eduardo Phillipe De Borba Lee
 
 ### Casos de Uso equipe 04
 Realizar pedido
@@ -86,7 +87,6 @@ Auxiliar a equipe 04
 <s>Gerar relatório de Acessórios por Categoria</s>
 
 # Equipe 10
-- EDUARDO PHILLIPE DE BORBA LEE
 - LUAN FERNANDO DE SOUZA FERREIRA
 - LUAN MARCELO LACOWICZ
 
