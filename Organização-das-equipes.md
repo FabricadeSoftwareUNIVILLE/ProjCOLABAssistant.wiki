@@ -20,7 +20,7 @@
 - Tháfila - thafilakrumf
 
 ### Casos de Uso equipe 02
-- Reportar Evolução da Produção
+Acompanhar pedido
 
 <s>Manter Usuário</s>
 
@@ -48,7 +48,7 @@ Manter Cores Padrões dos Acessórios
 
 ### Casos de Uso equipe 04
 Realizar pedido
-Acompanhar pedido
+Reportar Evolução da Produção
 
 <s>Registro de novos terapeutas ocupacionais</s>
 
